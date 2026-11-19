@@ -42,6 +42,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.4.1",
+          "buildVersion": "6.4.199",
+          "date": "2026-11-18",
+          "localizedDescription": "上游源文件：ani-6.4.1.ipa",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+          "size": 48615556
+        },
+        {
           "version": "6.4.0",
           "buildVersion": "6.4.99",
           "date": "2026-10-24",
