@@ -983,6 +983,14 @@
       },
       "versions": [
         {
+          "version": "1.13.4",
+          "buildVersion": "11304",
+          "date": "2026-11-29",
+          "localizedDescription": "上游源文件：ios_no_sign.ipa",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31995905
+        },
+        {
           "version": "1.13.3",
           "buildVersion": "11303",
           "date": "2026-11-08",
