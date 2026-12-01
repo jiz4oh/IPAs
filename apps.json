@@ -328,6 +328,22 @@
       "category": "social",
       "versions": [
         {
+          "version": "12.46.1",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "size": 296052296
+        },
+        {
+          "version": "12.46.1",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+          "size": 322963218
+        },
+        {
           "version": "12.39",
           "buildVersion": "20",
           "date": "2026-11-06",
