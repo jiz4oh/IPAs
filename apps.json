@@ -171,6 +171,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "4.2.0",
+          "buildVersion": "305",
+          "date": "2026-12-04",
+          "localizedDescription": "上游源文件：Apollo-Reborn-4.2.0.ipa",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0.ipa",
+          "size": 98345899
+        },
+        {
           "version": "4.1.0",
           "buildVersion": "304",
           "date": "2026-11-14",
