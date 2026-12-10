@@ -336,6 +336,22 @@
       "category": "social",
       "versions": [
         {
+          "version": "12.51",
+          "buildVersion": "29",
+          "date": "2026-12-10",
+          "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa",
+          "size": 268417642
+        },
+        {
+          "version": "12.51",
+          "buildVersion": "29",
+          "date": "2026-12-10",
+          "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
+          "size": 295331780
+        },
+        {
           "version": "12.46.1",
           "buildVersion": "1",
           "date": "2026-11-30",
@@ -511,6 +527,14 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09",
+          "localizedDescription": "上游源文件：Feather.ipa",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944
+        },
+        {
           "version": "2.9.0",
           "buildVersion": "1",
           "date": "2026-07-05",
@@ -674,6 +698,14 @@
       "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "date": "2026-12-07",
+          "localizedDescription": "上游源文件：Kazumi_ios_2.4.9_no_sign.ipa",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267
+        },
         {
           "version": "2.4.8",
           "buildVersion": "20408",
