@@ -339,6 +339,22 @@
           "version": "12.51",
           "buildVersion": "29",
           "date": "2026-12-10",
+          "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "size": 268423146
+        },
+        {
+          "version": "12.51",
+          "buildVersion": "29",
+          "date": "2026-12-10",
+          "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+          "size": 295337284
+        },
+        {
+          "version": "12.51",
+          "buildVersion": "29",
+          "date": "2026-12-10",
           "localizedDescription": "上游源文件：NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa",
           "size": 268417642
