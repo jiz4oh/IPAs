@@ -715,6 +715,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "20500",
+          "date": "2026-12-13",
+          "localizedDescription": "上游源文件：Kazumi_ios_2.5.0_no_sign.ipa",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036
+        },
+        {
           "version": "2.4.9",
           "buildVersion": "20409",
           "date": "2026-12-07",
