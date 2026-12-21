@@ -1095,6 +1095,14 @@
       },
       "versions": [
         {
+          "version": "1.13.5",
+          "buildVersion": "11305",
+          "date": "2026-12-21",
+          "localizedDescription": "上游源文件：SimpleLive-iOS-v1.13.5-unsigned.ipa",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+          "size": 35420463
+        },
+        {
           "version": "1.13.4",
           "buildVersion": "11304",
           "date": "2026-11-29",
