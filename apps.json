@@ -42,6 +42,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "date": "2026-12-30",
+          "localizedDescription": "上游源文件：ani-6.5.1.ipa",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460
+        },
+        {
           "version": "6.4.1",
           "buildVersion": "6.4.199",
           "date": "2026-11-18",
@@ -170,6 +178,14 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a1/d8/a6/a1d8a63c-1534-2a04-b0fe-3de6e9c800b9/AppIcon-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg",
       "category": "social",
       "versions": [
+        {
+          "version": "4.3.1",
+          "buildVersion": "308",
+          "date": "2027-01-01",
+          "localizedDescription": "上游源文件：Apollo-Reborn-4.3.1.ipa",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "size": 142642683
+        },
         {
           "version": "4.3.0",
           "buildVersion": "307",
