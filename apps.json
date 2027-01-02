@@ -42,6 +42,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
+          "date": "2027-01-02",
+          "localizedDescription": "上游源文件：ani-6.5.2.ipa",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613
+        },
+        {
           "version": "6.5.1",
           "buildVersion": "6.5.199",
           "date": "2026-12-30",
@@ -1142,6 +1150,14 @@
         "repo": "June6699/dart_simple_live"
       },
       "versions": [
+        {
+          "version": "1.13.6",
+          "buildVersion": "11306",
+          "date": "2027-01-02",
+          "localizedDescription": "上游源文件：SimpleLive-iOS-v1.13.6-unsigned.ipa",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+          "size": 35454666
+        },
         {
           "version": "1.13.5",
           "buildVersion": "11305",
